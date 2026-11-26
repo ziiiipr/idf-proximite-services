@@ -119,6 +119,6 @@ Des indices similaires existent déjà dans des analyses officielles (INSEE, ser
 
 ## 🤖 Création en collaboration avec une IA
 
-N'étant pas un spécialiste en pipeline ETL et en formattage complexe de cartes pour des fichiers HTML, ce projet a été réalisé pour une partie de ces tâches avec une IA (Claude). Certaines validations ou optimisation côté PostGIS ont aussi été revues par l'IA. 
+N'étant pas un spécialiste en formattage complexe de cartes pour des fichiers HTML, ce projet a été réalisé pour une partie de ces tâches avec une IA (Claude). Certaines validations ou optimisation côté PostGIS ont aussi été revues par l'IA. 
 
-Les choix statistiques, de méthodologie, pondération , sélection et exploration des données et des équipements utilisés dans les cartes etc sont des choix seulement fait par l'auteur.  
+Les choix statistiques, de méthodologie, pondération , sélection et exploration des données et des équipements utilisés dans les cartes etc sont mes choix.
